@@ -1,0 +1,5 @@
+aiogram
+feedparser
+aiohttp
+requests
+beautifulsoup4
